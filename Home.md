@@ -8,9 +8,9 @@ Welcome to the Keystickers wiki!
 
 [Secure Setup](https://github.com/Satoshiware/Keystickers/wiki/Secure-Setup)
 
-[ss](https://github.com/Satoshiware/Keystickers/wiki/Paper-Wallet-Rubbutle)
+[Paper Wallet Rubbutle](https://github.com/Satoshiware/Keystickers/wiki/Paper-Wallet-Rubbutle)
 
-[s](https://github.com/Satoshiware/Keystickers/wiki/Software-Overview)
+[Software Overview](https://github.com/Satoshiware/Keystickers/wiki/Software-Overview)
 
-[sss](https://github.com/Satoshiware/Keystickers/wiki/Printing-Bug)
+[Printing Bug](https://github.com/Satoshiware/Keystickers/wiki/Printing-Bug)
 
