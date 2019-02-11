@@ -19,3 +19,8 @@ The Keystickers' repository contains the IntelliJ project settings; however, the
 **Select the JDK of choice.** If there is not one available with Java version 8 or later, visit ![AdoptOpenJDK.net](https://adoptopenjdk.net) to get one installed.
 
 ![Select JDK](https://user-images.githubusercontent.com/905743/52592599-0d560980-2e04-11e9-866c-c2a883f1ea2b.png)
+
+
+**Name it "KS-JDK".** It can be any name, but it must be "KS-JDK" if you plan on contributing to the GitHub repository (avoids commit conflicts).
+
+![KS-JDK](https://user-images.githubusercontent.com/905743/52593924-670c0300-2e07-11e9-8fab-9a716b54af1d.png)
