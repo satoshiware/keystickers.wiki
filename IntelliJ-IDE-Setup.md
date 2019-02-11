@@ -17,4 +17,4 @@ The Keystickers' repository contains the IntelliJ project settings; however, the
 
 3. Enter "-v" or "-s" for "Program Arguments" and click OK
 
-![run configuration](https://user-images.githubusercontent.com/905743/52597996-c40cb680-2e11-11e9-96e3-f5fcc5300407.png)
+![run configuration](https://user-images.githubusercontent.com/905743/52598422-e6530400-2e12-11e9-9726-675524b77327.png)
