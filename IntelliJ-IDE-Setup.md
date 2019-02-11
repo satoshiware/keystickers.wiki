@@ -6,3 +6,10 @@ The Keystickers' repository contains the IntelliJ project settings; however, the
 2. Set "Project Language Level" to 8
 3. Configure "Project Compiler Output" to the "out" directory
 ![Project Structure](https://user-images.githubusercontent.com/905743/52595252-a8ea7880-2e0a-11e9-8838-d37cd15dcdfa.png)
+
+
+**Create Run configuration for Main.main()**
+1. Right Click on "Main" Java Class
+2. Click "Create 'Main.main()'..."
+
+![Main.main()](https://user-images.githubusercontent.com/905743/52597536-704d9d80-2e10-11e9-956c-1478901d112c.png)
