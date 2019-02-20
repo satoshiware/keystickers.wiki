@@ -1,5 +1,7 @@
 ![HWRNGs](https://user-images.githubusercontent.com/905743/53106657-baa9db00-34f0-11e9-9a3d-e9079865e156.png)
 
+![select hwrng](https://user-images.githubusercontent.com/905743/53107953-6a804800-34f3-11e9-8ec7-faa426dd5ec9.png)
+
 TrueRNG3
 	Website: 	ubld.it/truerng_v3
 	Install Guide: 	ubld.it/products/support/truerng-install-guide
