@@ -1,4 +1,4 @@
-The Keystickers' software has the ability to add a third entropy source intended for external HWRNGs. The first two entropy sources are Cryptographically Secure Pseudo RNGs. For all intents and purposes, this is more than sufficient; but, for the utmost piece of mind, pure entropy for each key may be desirable.
+The Keystickers' software has the ability to add a third entropy source intended for external HWRNGs. The first two entropy sources are Cryptographically Secure Pseudo RNGs. For all intents and purposes, this is more than sufficient; but, for the utmost piece of mind, pure entropy for each generated key may be desirable.
 
 ![HWRNGs](https://user-images.githubusercontent.com/905743/53106657-baa9db00-34f0-11e9-9a3d-e9079865e156.png)
 
