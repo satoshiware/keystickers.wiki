@@ -1,15 +1,20 @@
-The Keystickers' software has the ability to add a third entropy source intended for external HWRNGs. The first two entropy sources are Cryptographically Secure Pseudo RNGs. For all intents and purposes, this is more than sufficient; but, for the utmost piece of mind, pure entropy for each generated key may be desirable.
+The Keystickers' software has the ability to add a third entropy source intended for external HWRNGs. The first two entropy sources are Cryptographically Secure Pseudo RNGs. For all intents and purposes, this is more than sufficient; but, for the utmost piece of mind, pure entropy for each key generated may be desirable.
 
 ![HWRNGs](https://user-images.githubusercontent.com/905743/53106657-baa9db00-34f0-11e9-9a3d-e9079865e156.png)
 
-![select hwrng](https://user-images.githubusercontent.com/905743/53107953-6a804800-34f3-11e9-8ec7-faa426dd5ec9.png)
 
-TrueRNG3
+Click on "Select Ext. RNG Source" to select the file that represents the HWRNG. The software accesses the HWRNG data stream as if it was a file. For non-Linux Operating Systems, this may be a problem. One solution is to dump the random data into an actual file and then read from that. In Linux/Unix, "Everything is a file" including hardware devices so reading directly from the device is possible.
+
+![Select HWRNG](https://user-images.githubusercontent.com/905743/53107953-6a804800-34f3-11e9-8ec7-faa426dd5ec9.png)
+***
+There are several HWRNGs to choose from. Here are some that have been experimented with here at Satoshiware and a few notes regarding each one.
+
+### TrueRNG3
 	Website: 	ubld.it/truerng_v3
 	Install Guide: 	ubld.it/products/support/truerng-install-guide
 	RNG Source: 	/dev/TrueRNG
 
-RPi HWRNG
+### RPi HWRNG
 	Installation:	sudo apt-get update
 			sudo apt-get install -y  rng-tools
 			sudo nano /etc/default/rng-tools
@@ -17,14 +22,15 @@ RPi HWRNG
 			sudo service rng-tools restart
 	RNG Source: 	/dev/random
 
-Chaos Key
+### Chaos Key
 	Website:	Altusmetrum.org/ChaosKey/
 	RNG Source:	/dev/random
 	Notes: 		After installation, this will automatically feed the entropy pool (/dev/random).
 			The driver is available on most Linux kernels; however, it has been removed from Raspbian. 
-			The source code, github.com/JulienVdG/raspki, is an example of a Raspbian kernel with Chaos Key support.
+			The source code, github.com/JulienVdG/raspki, is an example of a Raspbian kernel with
+			Chaos Key support.
 
-BitBabbler
+### BitBabbler
 	Website:	bitbabbler.org/
 	Installation:	sudo apt-get install bit-babbler
 	Configuration:	/etc/bit-babbler/seedd.conf
@@ -38,7 +44,7 @@ BitBabbler
 			If a .dat file is too small, it will be rejected by the Keystickers' java program.
 			Files should only be used one time and then discarded!
 
-Araneus Alea II TRNG
+### Araneus Alea II TRNG
 	Website:	araneus.fi/products/alea2/en
 	Installation:	sudo apt-get install libusb-dev
 			Copy the Alea Linux files into its own directory
@@ -49,7 +55,7 @@ Araneus Alea II TRNG
 			If a .dat file is too small, it will be rejected by the Keystickers' java program.
 			Files should only be used one time and then discarded!
 
-FST-01 (NeuG)
+### FST-01 (NeuG)
 	Website:	gniibe.org/memo/development/gnuk/rng/neug.html
 	Purchase: 	shop.fsf.org/storage-devices/neug-usb-true-random-number-generator
 	Installation:	This device initially works as a regular USB memory stick. 
@@ -58,14 +64,14 @@ FST-01 (NeuG)
 	Configuration:	stty -F /dev/ttyACM0 -echo raw -parenb	
 	RNG Source:	/dev/ttyACM0
 
-TRNG-N1
+### TRNG-N1
 	Website:	electrodoodle.com/trng
 	Purchase:	amazon.com/EDD-TRNG-N1-By-ElectroDoodle/dp/B07BRWVC5R
 			ebay.com/itm/True-Random-Number-Generator-USB-2-0-By-ElectroDoodle-/173293195118
 	Configuration:	stty -F /dev/ttyACM0 -echo raw -parenb	
 	RNG Source:	/dev/ttyACM0
 
-OneRNG
+### OneRNG
 	Website:	onerng.info
 	Purchase:	moonbase.tictail.com/
 	Installation:	stty raw -echo </dev/ttyACM0	# Put the tty device into raw mode (no echo, treat special like any other characters)
@@ -73,11 +79,12 @@ OneRNG
 			echo cmdO >/dev/ttyACM0		# Turn on the feed to the USB
 	RNG Source: 	/dev/ttyACM0
 
-Infinite Noise
-	Websites:	13-37.org/en/shop/infinite-noise-trng
-			https://github.com/13-37-org/infnoise
-			crowdsupply.com/13-37/infinite-noise-trng
+### Infinite Noise
+	Websites:	[13-37.org/en/shop/infinite-noise-trng](13-37.org/en/shop/infinite-noise-trng)
+			[https://github.com/13-37-org/infnoise](https://github.com/13-37-org/infnoise)
+			[crowdsupply.com/13-37/infinite-noise-trng](crowdsupply.com/13-37/infinite-noise-trng)
 	Installation:	Download and install the driver. See user manual for details.
-			Plug Infinite Noise into the RPi computer; it will automatically start and it will autofeed /dev/random
+			Plug Infinite Noise into the RPi computer; it will automatically start and it will auto feed
+			/dev/random
 	RNG Source: 	/dev/random
 
