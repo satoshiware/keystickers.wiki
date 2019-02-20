@@ -1,3 +1,5 @@
+The Keystickers' software has the ability to add a third entropy source intended for external HWRNGs. The first two entropy sources are Cryptographically Secure Pseudo RNGs. For all intents and purposes, this is more than sufficient; but, for the utmost piece of mind, pure entropy for each key may be desirable.
+
 ![HWRNGs](https://user-images.githubusercontent.com/905743/53106657-baa9db00-34f0-11e9-9a3d-e9079865e156.png)
 
 ![select hwrng](https://user-images.githubusercontent.com/905743/53107953-6a804800-34f3-11e9-8ec7-faa426dd5ec9.png)
@@ -19,8 +21,8 @@ Chaos Key
 	Website:	Altusmetrum.org/ChaosKey/
 	RNG Source:	/dev/random
 	Notes: 		After installation, this will automatically feed the entropy pool (/dev/random).
-			The driver is available on most Linux kernels; however, it has been removed from raspbian. 
-			The source code, github.com/JulienVdG/raspki, is an example of a raspbian kernel with Chaos Key support.
+			The driver is available on most Linux kernels; however, it has been removed from Raspbian. 
+			The source code, github.com/JulienVdG/raspki, is an example of a Raspbian kernel with Chaos Key support.
 
 BitBabbler
 	Website:	bitbabbler.org/
