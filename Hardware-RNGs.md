@@ -1,21 +1,15 @@
-The Keystickers' software has the ability to add a third entropy source intended for external HWRNGs. The first two entropy sources are Cryptographically Secure Pseudo RNGs. For all intents and purposes, this is more than sufficient; but, for the utmost piece of mind, pure entropy for each key generated may be desirable.
+The Keystickers' software has the ability to add a third entropy source intended for external HWRNGs. The first two entropy sources are Cryptographically Secure Pseudo RNGs. For all intents and purposes, this is more than sufficient; but, for the utmost piece of mind, pure entropy for each key generated may be desirable. **Note:** All entropy sources are mixed (XOR) in such a way that the best entropy always prevails. 
 
 ![HWRNGs](https://user-images.githubusercontent.com/905743/53106657-baa9db00-34f0-11e9-9a3d-e9079865e156.png)
 
 
-Click on "Select Ext. RNG Source" to select the file that represents the HWRNG. The software accesses the HWRNG data stream as if it was a file. For non-Linux Operating Systems, this may be a problem. One solution is to dump the random data into an actual file and then read from that. In Linux/Unix, "Everything is a file" including hardware devices so reading directly from the hardware is possible.
+Click on "Select Ext. RNG Source" to select the file that represents the HWRNG (see screenshot below for details). The software accesses the HWRNG data stream as if it was a file. For non-Linux Operating Systems, this may be a problem. One solution is to dump the random data into an actual file and then read from that. In Linux/Unix, "Everything is a file" including hardware devices so reading directly from the hardware is possible for most devices. A few HWRNG devices, even in Linux, have proprietary access that require its own program to get random data. The workaround is the same; dump the random data into a file and then select that file as the external RNG source.
 
-SOME ONLY WORK ON LINUX!! no exception. Made to feed the entropy pool /dev/random
-
-**Notes:** The Keystickers' java program specially looks for the ".dat" extension to skip any baudrate testing. If a .dat file is too small, it will be rejected by the Keystickers' java program. Files should only be used one time and then discarded!
-
-**Notes:** After installation and configuration, BitBabbler (seedd) should run in the background and feed the OS entropy pool (/dev/random); however, if this doesn't work, use the seedd command to fill a .dat file with random data. The Keystickers' java program specially looks for the ".dat" extension to skip any baudrate testing. For whatever reason, the seedd command would crash if too many bytes were requested at one time. This was overcome by using the append operator ">>" and then running the seedd command multiple times. If a .dat file is too small, it will be rejected by the Keystickers' java program. Files should only be used one time and then discarded!
-
-* **RNG Source:** /dev/random or /home/pi/Desktop/random-bytes.dat Some devices can't be read directly even in linux and will have to dump to a file first.
+If accessing an actual file, that file must have a **.dat** extension. This will skip baudrate testing; this prevents premature consumption of the random data. Also, .dat files must be sufficiently large. The program will throw an EOF (End Of File) error at the command line if all random data is consumed. **Note:** Each file should only be used once and then discarded!
 
 ![Select HWRNG](https://user-images.githubusercontent.com/905743/53107953-6a804800-34f3-11e9-8ec7-faa426dd5ec9.png)
 ***
-Below are are several HWRNGs that were experimented with on the Raspberry Pi (using Raspbian).  to choose from. Here are some that have been experimented with here at Satoshiware and a few notes regarding each one.
+Below are several HWRNGs that were experimented with on the Raspberry Pi (Raspbian). There are some notes that may be useful. Solicit the manufacturer for further information and diagnostic help.
 
 ## TrueRNG3
 * **Website:** [ubld.it/truerng_v3](http://ubld.it/truerng_v3)
@@ -79,4 +73,3 @@ The driver is available on most Linux kernels; however, it has been removed from
 * **Purchase:** [13-37.org/en/shop/infinite-noise-trng](https://13-37.org/en/shop/infinite-noise-trng)
 * **GitHub:** [https://github.com/13-37-org/infnoise](https://github.com/13-37-org/infnoise)
 * **RNG Source:** /dev/random
-
