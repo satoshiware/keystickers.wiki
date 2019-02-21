@@ -18,9 +18,9 @@ SOME ONLY WORK ON LINUX!! no exception. Made to feed the entropy pool /dev/rando
 Below are are several HWRNGs that were experimented with on the Raspberry Pi (using Raspbian).  to choose from. Here are some that have been experimented with here at Satoshiware and a few notes regarding each one.
 
 ## TrueRNG3
-* 	**Website:** [ubld.it/truerng_v3](http://ubld.it/truerng_v3)
-* 	**Install Guide:** [ubld.it/products/support/truerng-install-guide](http://ubld.it/products/support/truerng-install-guide)
-* 	**RNG Source:** /dev/TrueRNG
+* **Website:** [ubld.it/truerng_v3](http://ubld.it/truerng_v3)
+* **Install Guide:** [ubld.it/products/support/truerng-install-guide](http://ubld.it/products/support/truerng-install-guide)
+* **RNG Source:** /dev/TrueRNG
 
 ## Raspberry Pi HWRNG
 * **Installation:**<pre><code>sudo apt-get update\
@@ -34,24 +34,37 @@ sudo service rng-tools restart
 * **Website:** [Altusmetrum.org/ChaosKey](http://www.Altusmetrum.org/ChaosKey)
 * **Notes:** After installation, this will automatically feed the entropy pool (/dev/random).\
 The driver is available on most Linux kernels; however, it has been removed from Raspbian.
+* **RNG Source:** /dev/random
 
 ## BitBabbler
 * **Website:** [bitbabbler.org](http://www.bitbabbler.org)
 * **Installation:** <pre><code>sudo apt-get install bit-babbler</code></pre>
 * **Configuration File:** /etc/bit-babbler/seedd.conf
-* **Run Command:** <pre><code>seedd -f 4 -b 65000 >> random-bytes.dat  # Output bytes to a file.</code></pre>
+* **RNG Source:** /dev/random
+* **Create Entropy File:** <pre><code>\# Run the following command multiple times.\
+                            \# Each execution will append 65 KB to the file random-bytes.dat\
+                            seedd -f 4 -b 65000 >> random-bytes.dat  # Output bytes to a file.</code></pre>
 
 ## Araneus Alea II TRNG
 * **Website:** [araneus.fi/products/alea2/en](https://www.araneus.fi/products/alea2/en)
+* **Installation:** <pre><code>sudo apt-get install libusb-dev\
+		    \# Copy the Alea Linux files into its own directory\
+		    \# From the terminal, move to the Alea directory and run "make"\
+                    "make"</code></pre>
+* **Create Entropy File:** <pre><code>\# Execute "randomfile" multiple times from the Alea directory.\
+                           \# Each execution will append 1 MB to the file random-bytes.dat\
+                           /.../AleaDirectory/randomfile -b 1000000 >> random-byts.dat</code></pre>
 
 ## FST-01 (NeuG)
 * **Website:** [gniibe.org/memo/development/gnuk/rng/neug.html](https://www.gniibe.org/memo/development/gnuk/rng/neug.html)
 * **Purchase:** [shop.fsf.org/storage-devices/neug-usb-true-random-number-generator](https://shop.fsf.org/storage-devices/neug-usb-true-random-number-generator)
 * **Configuration:** <pre><code>stty -F /dev/ttyACM0 -echo raw -parenb</code></pre>
+* **RNG Source:** /dev/ttyACM0
 
 ## TRNG-N1
 * **Website:**	[electrodoodle.com](http://www.electrodoodle.com)
 * **Configuration:** <pre><code>stty -F /dev/ttyACM0 -echo raw -parenb</code></pre>
+* **RNG Source:** /dev/ttyACM0
 
 ## OneRNG
 * **Website:** [onerng.info](http://www.onerng.info)
@@ -59,9 +72,11 @@ The driver is available on most Linux kernels; however, it has been removed from
 * **Configuration:** <pre><code>stty raw -echo </dev/ttyACM0  # Put the tty device into raw mode\
                                echo cmd0 >/dev/ttyACM0       # Put the device into the avalanche/whitening mode\
                                echo cmdO >/dev/ttyACM0       # Turn on the feed to the USB</code></pre>
+* **RNG Source:** /dev/ttyACM0
 
 ## Infinite Noise
 * **Website:** [crowdsupply.com/13-37/infinite-noise-trng](https://crowdsupply.com/13-37/infinite-noise-trng)
 * **Purchase:** [13-37.org/en/shop/infinite-noise-trng](https://13-37.org/en/shop/infinite-noise-trng)
 * **GitHub:** [https://github.com/13-37-org/infnoise](https://github.com/13-37-org/infnoise)
+* **RNG Source:** /dev/random
 
