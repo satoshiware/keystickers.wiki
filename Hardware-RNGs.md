@@ -48,10 +48,10 @@ The driver is available on most Linux kernels; however, it has been removed from
 ## Araneus Alea II TRNG
 * **Website:** [araneus.fi/products/alea2/en](https://www.araneus.fi/products/alea2/en)
 * **Installation:** <pre><code>sudo apt-get install libusb-dev\
-		    \# Copy the Alea Linux files into its own directory\
-		    \# From the terminal, move to the Alea directory and run "make"\
-                    "make"</code></pre>
-* **Create Entropy File:** <pre><code>\# Execute "randomfile" multiple times from the Alea directory.\
+		    \# Copy the Alea Linux files into their own directory\
+		    \# From the new Alea directory, run the "make" command\
+                    /.../AleaDirectory/make</code></pre>
+* **Create Entropy File:** <pre><code>\# Execute "randomfile" multiple times from the Alea directory\
                            \# Each execution will append 1 MB to the file random-bytes.dat\
                            /.../AleaDirectory/randomfile -b 1000000 >> random-byts.dat</code></pre>
 
