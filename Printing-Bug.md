@@ -1,1 +1,1 @@
-Printing Bug
+![Print to File](https://user-images.githubusercontent.com/905743/53188276-3de73180-35c2-11e9-8c30-87c766bf4bd5.png)
