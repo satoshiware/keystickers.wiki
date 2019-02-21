@@ -1,1 +1,3 @@
+There is a printing bug with some versions of JDK on Raspbian Linux. The exact source of the problem is not fully known. The initial resources to get Keystickers off the ground were limited; additional help from development communities is needed to find the proper solution. Fortunately, the same problematic print dialog has a checkbox to "Print To File". This will output a file in .ps (Post Script) format. That file can be opened and printed with any PDF viewer. **Note:** Avoid double prints and make sure to securely delete the file when done.
+
 ![Print to File](https://user-images.githubusercontent.com/905743/53188276-3de73180-35c2-11e9-8c30-87c766bf4bd5.png)
