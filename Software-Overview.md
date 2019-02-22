@@ -5,6 +5,8 @@ Most devices populate the well known /dev/random and the data stream can pull fr
 Ext RNG Source. Prints data to the command line. What other features do the same?
 
 
+[Print Sample](https://github.com/Satoshiware/Keystickers/files/2895006/KS.Sample.pdf)
+
 
 ![Baudrate](https://user-images.githubusercontent.com/905743/53258421-d694b480-3689-11e9-9ea8-938ebf308840.png)
 ![QC Log](https://user-images.githubusercontent.com/905743/53258422-d694b480-3689-11e9-8e6d-bfe37afa1d1d.png)
