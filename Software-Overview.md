@@ -30,7 +30,14 @@ If the **QC Destination** is set, each time the **Print** button is pressed a **
 ![QC Log](https://user-images.githubusercontent.com/905743/53258422-d694b480-3689-11e9-8e6d-bfe37afa1d1d.png)
 
 ## QC Validation
+Click the **Quality Control (QC)** button on the Main GUI to open the QC Validation tool. Either a Private Key or Public Key can be entered into the text box (press the "Enter" key when done). The first screen shot below shows the QC validation tool when it is first opened (or after blank data is entered).\
 ![QC Validation - Blank](https://user-images.githubusercontent.com/905743/53258425-d72d4b00-3689-11e9-9379-c6bdcba62bca.png)
-![QC Validation - Public Key](https://user-images.githubusercontent.com/905743/53258426-d72d4b00-3689-11e9-8b8c-cd62118ad386.png)
+
+After a Private Key is successfully entered, its validation code appears on the left.\
 ![QC Validation - Private Key](https://user-images.githubusercontent.com/905743/53258427-d72d4b00-3689-11e9-8a5b-0198f5e6c133.png)
+
+When a Public Key is successfully processed, its validation code appears on the right.\
+![QC Validation - Public Key](https://user-images.githubusercontent.com/905743/53258426-d72d4b00-3689-11e9-8b8c-cd62118ad386.png)
+
+When a matching Public and Private Key are consecutively entered (order does not matter), the QC Validation tool changes color and indicates a "Valid Key Pair".\
 ![QC Validation - Success](https://user-images.githubusercontent.com/905743/53258428-d72d4b00-3689-11e9-8ea9-9fa674aac68f.png)
