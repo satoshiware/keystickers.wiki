@@ -22,6 +22,7 @@ A third RNG source can be configured to help produce keys with even better entro
 ![Baudrate](https://user-images.githubusercontent.com/905743/53258421-d694b480-3689-11e9-9ea8-938ebf308840.png)
 
 ## RNG Validation
+Click on the **RNG Visual Check** button to show windows for each Random Number Generator. This provides a quick way to verify each RNG source is working properly. Note: this does not demonstrate entropy (randomness) quality; it only shows that each one is operating as intended.\
 ![RNG Validation](https://user-images.githubusercontent.com/905743/53258429-d7c5e180-3689-11e9-8823-43d04bb4b945.png)
 
 ## QC Log
