@@ -1,16 +1,15 @@
-Welcome to the Keystickers wiki!
+Welcome to the Keystickers' wiki!
 
-[Hardware RNGs](https://github.com/Satoshiware/Keystickers/wiki/Hardware-RNGs)
+* [Code Overview](https://github.com/Satoshiware/Keystickers/wiki/Code-Overview)
 
-[IntelliJ IDE Setup](https://github.com/Satoshiware/Keystickers/wiki/IntelliJ-IDE-Setup)
+* [Hardware RNGs](https://github.com/Satoshiware/Keystickers/wiki/Hardware-RNGs)
 
-[Code Overview](https://github.com/Satoshiware/Keystickers/wiki/Code-Overview)
+* [IntelliJ IDE Setup](https://github.com/Satoshiware/Keystickers/wiki/IntelliJ-IDE-Setup)
 
-[Secure Setup](https://github.com/Satoshiware/Keystickers/wiki/Secure-Setup)
+* [Paper Wallet Rubbutle](https://github.com/Satoshiware/Keystickers/wiki/Paper-Wallet-Rubbutle)
 
-[Paper Wallet Rubbutle](https://github.com/Satoshiware/Keystickers/wiki/Paper-Wallet-Rubbutle)
+* [Printing Bug](https://github.com/Satoshiware/Keystickers/wiki/Printing-Bug)
 
-[Software Overview](https://github.com/Satoshiware/Keystickers/wiki/Software-Overview)
+* [Secure Setup](https://github.com/Satoshiware/Keystickers/wiki/Secure-Setup)
 
-[Printing Bug](https://github.com/Satoshiware/Keystickers/wiki/Printing-Bug)
-
+* [Software Overview](https://github.com/Satoshiware/Keystickers/wiki/Software-Overview)
