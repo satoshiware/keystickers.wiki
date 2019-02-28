@@ -1,5 +1,5 @@
 Welcome to the Keystickers' wiki!\
-More information about Keystickers can be found [here](https://www.satoshiware.org/keystickers).
+More information about Keystickers can be found <a href="https://www.satoshiware.org/keystickers/" target="_blank">here</a>.
 
 * [Code Overview](https://github.com/Satoshiware/Keystickers/wiki/Code-Overview)
 
