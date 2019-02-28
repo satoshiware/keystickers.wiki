@@ -1,8 +1,4 @@
+The diagram below covers all the essential security elements of the Keystickers software. The first thing the software does at startup is crosscheck all the SHA256 checksums of the external libraries with the values hard coded in the JarChecksums.java file. From there, the generation, management, and use of the private keys can be easily audited with the guidance from this chart. The creation of the QC (Quality Control) validation codes are not shown. They are created in the KSKey.java class and later written to a log file. It is highly recommended to use these QC codes to verify a portion of each Keystickers batch.
 
-
-[draw.io](https://www.draw.io)
-
-![keystickers code overview diagram](https://user-images.githubusercontent.com/905743/53590325-bdd74380-3b4e-11e9-9a24-d0f87b2c5889.png)
-
-
-[Keystickers Code Overview Diagram.zip](https://github.com/Satoshiware/Keystickers/files/2916432/Keystickers.Code.Overview.Diagram.zip)
+![Code Overview](https://user-images.githubusercontent.com/905743/53590325-bdd74380-3b4e-11e9-9a24-d0f87b2c5889.png) 
+Chart was built with [draw.io](https://www.draw.io). The file can be downloaded [here](https://github.com/Satoshiware/Keystickers/files/2916432/Keystickers.Code.Overview.Diagram.zip).
